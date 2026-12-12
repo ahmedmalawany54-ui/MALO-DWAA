@@ -58,7 +58,7 @@ int main() {
         assert(!bad.isReady());
     }
     std::string text;
-    assert(DrugDatabase::readFile("data/drugs.json", text));
+    assert(DrugDatabase::readFile("data/drugs.starter.json", text));
     assert(api.init(text));
     assert(api.isReady());
     assert(!api.init(text));                       // loading twice is refused
@@ -67,7 +67,7 @@ int main() {
     {
         JsonValue v = parse(api.info());
         assert(isOk(v));
-        assert(v.getInt("drugCount") == 16);
+        assert(v.getInt("drugCount") == 166);
         assert(v.getInt("interactionCount") == 13);
         assert(!v.getString("status").empty());
         assert(v.getArray("loadWarnings").empty());

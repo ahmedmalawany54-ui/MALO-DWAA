@@ -1,0 +1,8 @@
+Project: Malo Dwaa (ملو دواء)
+Student: Ahmed Mohamed Mostafa - ID 25030340 - Group G9
+
+GitHub repository (public):
+https://github.com/ahmedmalawany54-ui/MALO-DWAA
+
+Live website (GitHub Pages):
+https://ahmedmalawany54-ui.github.io/MALO-DWAA/

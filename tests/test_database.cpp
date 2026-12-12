@@ -4,17 +4,17 @@
 
 int main() {
     // =====================================================
-    // Part 1: the real dataset (data/drugs.json)
+    // Part 1: the real dataset (data/drugs.starter.json)
     // Run this program from the project root folder.
     // =====================================================
     std::string text, err;
-    bool read = DrugDatabase::readFile("data/drugs.json", text);
+    bool read = DrugDatabase::readFile("data/drugs.starter.json", text);
     assert(read);
 
     DrugDatabase db;
     bool ok = db.load(text, err);
     assert(ok);
-    assert(db.drugCount() == 16);
+    assert(db.drugCount() == 166);
     assert(db.interactionCount() == 13);
     assert(db.warnings().empty());               // the starter file must be clean
     assert(!db.dataStatus().empty());            // the "needs verification" note is there
